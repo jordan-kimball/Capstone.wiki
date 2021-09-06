@@ -1,2 +1,6 @@
 Potential Topics:
 # Assist with NECCDC Infrastructure (Service)
+This service capstone would be to assist Devin/Joe with setting up the environment for the NECCDC competition in the spring, or do whatever else is neccesary.  I will be going into red teaming once I graduate, so having a project directly tied to applied penetration testing would be interesting as well as give me a perspective of the opposite side of pen testing.  T
+
+# Second Choice: Windows 11 research
+In the event that the NECCDC service project does not pan out, I would be interested in doing security research into some of the new features in windows 11.  A few topics could be the new windows terminal, containerization, and new package manager among other things.  I have been using Windows 11 for the last few months, and am really interested in looking more into the new OS.  This project would involve identifying a narrower topic, and then doing research into how the new feature is implemented and finding any security concerns.  
