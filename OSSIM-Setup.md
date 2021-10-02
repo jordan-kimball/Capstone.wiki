@@ -18,6 +18,7 @@ Windows uses a local HIDS agent deployed on each host.
     1. Set User Account Control: Run all administrators in Admin Approval Mode to Disabled (recommended).
 1. Apply changes and restart the machine.
 
+**Note:** The Winexe installation utility may trigger a false positive alert as a “potential hacking tool” during an authorized application installation, even though the Winexe remote installation is an authorized action. In this instance, the best practices are to either whitelist the IP address of USM Appliance, or temporarily disable the antivirus software during the installation. 
 
 **Deployment:**
 1. Go to Environment > Assets & Groups > Assets.
