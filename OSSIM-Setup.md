@@ -16,7 +16,7 @@ Windows uses a local HIDS agent deployed on each host.
     1. Go to Local Policies > Security Options
     1. Set Network access: Shares that can be accessed anonymously to IPC.
     1. Set User Account Control: Run all administrators in Admin Approval Mode to Disabled (recommended).
-1.Apply changes and restart the machine.
+1. Apply changes and restart the machine.
 **Deployment:**
     Go to Environment > Assets & Groups > Assets.
     Select the asset(s) you want to edit. For assistance, see Selecting Assets in Asset List View.
