@@ -9,12 +9,11 @@ Windows uses a local HIDS agent deployed on each host.
 1. Deselect Use Sharing Wizard (Recommended).
 1. Go to Control Panel > System and Security > Windows Firewall > Advanced Settings > Inbound Rules.
 1. Enable File and Printer Sharing (SMB-In).
-1.     Enable Windows Management Instrumentation (WMI) entry.
-1.     Go to Control Panel > User Accounts > Change User Account Control Settings.
-1.     Move the slider to Never notify.
-
-1.     Open Group Policy.
-1.         Go to Local Policies > Security Options
+1. Enable Windows Management Instrumentation (WMI) entry.
+1. Go to Control Panel > User Accounts > Change User Account Control Settings.
+1. Move the slider to Never notify.
+1. Open Group Policy.
+1. 1. Go to Local Policies > Security Options
 1.         Set Network access: Shares that can be accessed anonymously to IPC.
 1.         Set User Account Control: Run all administrators in Admin Approval Mode to Disabled (recommended).
 1.     Apply changes and restart the machine.
