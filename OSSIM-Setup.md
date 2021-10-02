@@ -20,14 +20,10 @@ Windows uses a local HIDS agent deployed on each host.
 
 
 **Deployment:**
-    Go to Environment > Assets & Groups > Assets.
-    Select the asset(s) you want to edit. For assistance, see Selecting Assets in Asset List View.
-
-    Click Actions, and then Deploy HIDS Agents.
-
-    The Deploy HIDS Agents screen appears.
-
-    Type your MS Windows login credentials. Domain is optional, but the user accounts must have administrator privileges.
-    Click Deploy.
-
-    USM Appliance deploys HIDS agents on the selected asset(s). For every deployment attempt, the system generates a message in the Message Center with the outcome.
+1. Go to Environment > Assets & Groups > Assets.
+1. Select the asset(s) you want to edit. For assistance, see Selecting Assets in Asset List View.
+1. Click Actions, and then Deploy HIDS Agents.
+1. The Deploy HIDS Agents screen appears.
+1. Type your MS Windows login credentials. Domain is optional, but the user accounts must have administrator privileges.
+1. Click Deploy.
+1. USM Appliance deploys HIDS agents on the selected asset(s). For every deployment attempt, the system generates a message in the Message Center with the outcome.
