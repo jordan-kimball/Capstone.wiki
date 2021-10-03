@@ -39,6 +39,9 @@ local HIDS agent deployed on each host
 
 **Note:** The Winexe installation utility may trigger a false positive alert as a “potential hacking tool” during an authorized application installation, even though the Winexe remote installation is an authorized action. In this instance, the best practices are to either whitelist the IP address of USM Appliance, or temporarily disable the antivirus software during the installation. 
 
+**Troubleshooting**
+
+Was having issues getting the windows workstation connected, suspected it was a firewall issue.  Enabled firewall logging ([See Here](https://windowsreport.com/is-windows-firewall-blocking-port-program/)) and saw that traffic was being blocked.  
 ### Deployment
 1. Go to Environment > Assets & Groups > Assets.
 1. Select the asset(s) you want to edit. For assistance, see Selecting Assets in Asset List View.
