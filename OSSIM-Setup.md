@@ -1,4 +1,6 @@
 OSSIM set up via ISO (standalone debian x64 install)
+## Asset Adding
+OSSIM is pretty good from what ive seen on autodetecting devices on the same subnet.  You can add assets manually as well if needed.  
 
 ## Host IDS Agents (HIDS) Setup
 
@@ -22,7 +24,7 @@ local HIDS agent deployed on each host
 ### Windows Workstation (Pro)
 local HIDS agent deployed on each host
 
-1. Go to Control Panel > Folder Options > View.
+1. Go to Control Panel > File Explorer Options > View.
 1. Deselect Use Sharing Wizard (Recommended).
 1. Go to Control Panel > System and Security > Windows Firewall > Advanced Settings > Inbound Rules.
 1. Enable File and Printer Sharing (SMB-In).
