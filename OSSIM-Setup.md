@@ -45,7 +45,7 @@ Was having issues getting the windows workstation connected, suspected it was a 
 
 ![](https://github.com/jordan-kimball/Capstone/blob/main/image.png)  
 
-Added a custom rule to allow incoming traffic from 192.168.121.200 on port 135 and it worked.  Not sure why RPC was being blocked.
+Added a custom rule to allow incoming traffic from 192.168.121.200 on port 135 as well as a allow ICMP from 192.168.121.200 (for availability checks) and it worked.  Not sure why RPC was being blocked.
 
 ### Deployment
 1. Go to Environment > Assets & Groups > Assets.
