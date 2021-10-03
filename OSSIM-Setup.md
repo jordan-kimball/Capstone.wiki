@@ -27,8 +27,8 @@ local HIDS agent deployed on each host
 1. Go to Control Panel > File Explorer Options > View.
 1. Deselect Use Sharing Wizard (Recommended).
 1. Go to Control Panel > System and Security > Windows Firewall > Advanced Settings > Inbound Rules.
-1. Enable File and Printer Sharing (SMB-In).
-1. Enable Windows Management Instrumentation (WMI) entry.
+    1. Enable File and Printer Sharing (SMB-In).
+    1. Enable Windows Management Instrumentation (WMI) entry.
 1. Go to Control Panel > User Accounts > Change User Account Control Settings.
 1. Move the slider to Never notify.
 1. Open Group Policy.
