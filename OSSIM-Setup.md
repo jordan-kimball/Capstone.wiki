@@ -42,7 +42,11 @@ local HIDS agent deployed on each host
 **Troubleshooting**
 
 Was having issues getting the windows workstation connected, suspected it was a firewall issue.  Enabled firewall logging ([See Here](https://windowsreport.com/is-windows-firewall-blocking-port-program/)) and saw that traffic was being blocked.
+
 ![](https://github.com/jordan-kimball/Capstone/blob/main/image.png)  
+
+Added a custom rule to allow incoming traffic from 192.168.121.200 on port 135 and it worked.  Not sure why RPC was being blocked.
+
 ### Deployment
 1. Go to Environment > Assets & Groups > Assets.
 1. Select the asset(s) you want to edit. For assistance, see Selecting Assets in Asset List View.
