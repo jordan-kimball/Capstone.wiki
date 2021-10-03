@@ -1,8 +1,10 @@
 OSSIM set up via ISO (standalone debian x64 install)
 
-## Host IDS Agents (HIDS)
+## Host IDS Agents (HIDS) Setup
 
 ### Windows Server
+local HIDS agent deployed on each host
+
 1. Go to Control Panel > Windows Firewall > Advanced Settings > Inbound Rules.
 1. Enable File and Printer Sharing (SMB-In).
 1. To allow NTLMv2 security, run gpedit.msc.
@@ -17,9 +19,8 @@ OSSIM set up via ISO (standalone debian x64 install)
         1. Send NTLMv2 response only\refuse LM & NTLM
 
 
-### Windows
-Windows uses a local HIDS agent deployed on each host.  
-**Prereqs:**
+### Windows Workstation (Pro)
+local HIDS agent deployed on each host
 
 1. Go to Control Panel > Folder Options > View.
 1. Deselect Use Sharing Wizard (Recommended).
@@ -36,7 +37,7 @@ Windows uses a local HIDS agent deployed on each host.
 
 **Note:** The Winexe installation utility may trigger a false positive alert as a “potential hacking tool” during an authorized application installation, even though the Winexe remote installation is an authorized action. In this instance, the best practices are to either whitelist the IP address of USM Appliance, or temporarily disable the antivirus software during the installation. 
 
-**Deployment:**
+### Deployment:
 1. Go to Environment > Assets & Groups > Assets.
 1. Select the asset(s) you want to edit. For assistance, see Selecting Assets in Asset List View.
 1. Click Actions, and then Deploy HIDS Agents.
