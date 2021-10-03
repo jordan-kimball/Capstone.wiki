@@ -1,6 +1,22 @@
 OSSIM set up via ISO (standalone debian x64 install)
 
 ## Host IDS Agents (HIDS)
+
+### Windows Server
+1. Go to Control Panel > Windows Firewall > Advanced Settings > Inbound Rules.
+1. Enable File and Printer Sharing (SMB-In).
+1. To allow NTLMv2 security, run gpedit.msc.
+1. Go to Local Security > Computer Configuration > Windows Settings > Security Settings > Local Policies > Security Options and change these settings.
+    1. Network Security: Minimum session security for NTLMSPP based (including secure RPC) clients, select
+        1. Require NTLMv2 session security
+        1. Require 128-bit encryption
+    1. Network Security: Minimum session security for NTLMSPP based (including secure RPC) servers, select
+        1. Require NTLMv2 session security
+        1. Require 128-bit encryption 
+    1. Network Security: LAN Manager Authentication level, select
+        1. Send NTLMv2 response only\refuse LM & NTLM
+
+
 ### Windows
 Windows uses a local HIDS agent deployed on each host.  
 **Prereqs:**
