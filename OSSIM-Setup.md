@@ -32,7 +32,7 @@ local HIDS agent deployed on each host
 1. Go to Control Panel > User Accounts > Change User Account Control Settings.
 1. Move the slider to Never notify.
 1. Open Group Policy.
-    1. Go to Local Policies > Security Options
+    1. Go to Computer Config > Windows Settings > Security Settings > Local Policies > Security Options
     1. Set Network access: Shares that can be accessed anonymously to IPC.
     1. Set User Account Control: Run all administrators in Admin Approval Mode to Disabled (recommended).
 1. Apply changes and restart the machine.
@@ -45,7 +45,8 @@ local HIDS agent deployed on each host
 1. Click Actions, and then Deploy HIDS Agents.
 1. The Deploy HIDS Agents screen appears.
 1. Type your MS Windows login credentials. Domain is optional, but the user accounts must have administrator privileges.
-1. Click Deploy.
-1. USM Appliance deploys HIDS agents on the selected asset(s). For every deployment attempt, the system generates a message in the Message Center with the outcome.
+1. Click Deploy. (Takes a couple mins, be patient)
+1. Outcome will be displayed in inbox (top right mail envelope) once completed
+
 
 See: https://cybersecurity.att.com/documentation/usm-appliance/asset-management/deploying-hids-agents.htm 
