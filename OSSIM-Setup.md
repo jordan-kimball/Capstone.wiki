@@ -74,7 +74,8 @@ Added a custom rule to allow incoming traffic from 192.168.121.200 on port 135 a
 1. Launch `/var/ossec/bin/manage_agents` on linux box, import key, paste in key, yes, quit
     1. **Note:** On some installations, Centos, for example, the command may be manage_client instead of manage_agents. 
 1. Edit `/var/ossec/etc/ossec-agent.conf` to change the server IP address to the USM Appliance. For me the only fle was ossec.conf and not ossec-agents.conf, so I edited that one instead.  Not sure why.
-1. Start the HIDS agent if it is not already running:```service ossec start
+1. Start the HIDS agent if it is not already running:
+```service ossec start
 chkconfig ossec-hids on```
 
 
