@@ -10,6 +10,7 @@ Download Relavent agent from: https://www.ossec.net/download-ossec/
 For Ubuntu: 
 
 `wget -q -O - https://updates.atomicorp.com/installers/atomic | sudo bash
+
 sudo apt-get install ossec-hids-agent`
 
 ### Windows Server
