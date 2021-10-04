@@ -78,3 +78,5 @@ Added a custom rule to allow incoming traffic from 192.168.121.200 on port 135 a
 1. On the USM Appliance, go to Environment > Detection, click HIDS Control, and then HIDS Service> Restart. 
 
 See: https://cybersecurity.att.com/documentation/usm-appliance/asset-management/deploying-hids-agents.htm 
+
+1. OSSIM generally doesnt really support firewalls very well, support is spotty.  From what I saw on forums it is recommended to just use snort and forward if necessary to ossim from there.  
