@@ -77,6 +77,4 @@ Added a custom rule to allow incoming traffic from 192.168.121.200 on port 135 a
 1. Start the HIDS agent if it is not already running:`service ossec start` and `chkconfig ossec-hids on` (second command was not working for me since ubuntu does not use chkconfig anymore.  This configured fine without the second command.)
 1. On the USM Appliance, go to Environment > Detection, click HIDS Control, and then HIDS Service> Restart. 
 
-
-On New HIDS Agent, select the host from the asset tree. 
 See: https://cybersecurity.att.com/documentation/usm-appliance/asset-management/deploying-hids-agents.htm 
