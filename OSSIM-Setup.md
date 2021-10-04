@@ -4,6 +4,13 @@ OSSIM is pretty good from what ive seen on autodetecting devices on the same sub
 
 ## Host IDS Agents (HIDS) Setup
 
+### Linux (Ubuntu 20.04 LTS)
+Download Relavent agent from: https://www.ossec.net/download-ossec/
+
+For Ubuntu: 
+`wget -q -O - https://updates.atomicorp.com/installers/atomic | sudo bash
+sudo apt-get install ossec-hids-agent`
+
 ### Windows Server
 local HIDS agent deployed on each host
 
