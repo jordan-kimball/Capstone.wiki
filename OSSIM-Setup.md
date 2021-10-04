@@ -57,7 +57,7 @@ Was having issues getting the windows workstation connected, suspected it was a 
 
 Added a custom rule to allow incoming traffic from 192.168.121.200 on port 135 as well as a allow ICMP from 192.168.121.200 (for availability checks) and it worked.  Not sure why they were being blocked.
 
-### Deployment
+### Deployment (Windows)
 1. Go to Environment > Assets & Groups > Assets.
 1. Select the asset(s) you want to edit. For assistance, see Selecting Assets in Asset List View.
 1. Click Actions, and then Deploy HIDS Agents.
@@ -66,5 +66,17 @@ Added a custom rule to allow incoming traffic from 192.168.121.200 on port 135 a
 1. Click Deploy. (Takes a couple mins, be patient)
 1. Outcome will be displayed in inbox (top right mail envelope) once completed
 
+### Deployment (Linux)
+1. Check that machine IP shows up under Environment > Assets & Groups
+1. Go to Environment > Detection
+1. Go to Agents > Agent Control > Add Agent > Networks > Select Network > Select IP of Box > Save
+1. Click on key in actions column (Far right) and copy
+1. Launch `/var/ossec/bin/manage_agents` on linux box, import key, paste in key, yes, quit
+    1. **Note:** On some installations, Centos, for example, the command may be manage_client instead of manage_agents. 
+1. Edit `/var/ossec/etc/ossec-agent.conf` to change the server IP address to the USM Appliance. For me the only fle was ossec.conf and not ossec-agents.conf, so I edited that one instead.  Not sure why.
+1. Start the HIDS agent if it is not already running:```service ossec start
+chkconfig ossec-hids on```
 
+
+On New HIDS Agent, select the host from the asset tree. 
 See: https://cybersecurity.att.com/documentation/usm-appliance/asset-management/deploying-hids-agents.htm 
