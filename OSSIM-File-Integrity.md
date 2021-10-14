@@ -1,0 +1,3 @@
+# OSSIM File Integrity
+OSSIM uses a system file check that scans for new files.  This runs at a regular interval, default to 20 hours.  OSSIM cannot detect new files unless a full scan is completed.  Once a file is spotted in a directory flagged for integrity montioring, file modifications are monitored in near real time.  
+https://cybersecurity.att.com/documentation/usm-appliance/ids-configuration/file-integrity-monitoring.htm 
