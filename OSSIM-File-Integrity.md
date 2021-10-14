@@ -4,7 +4,8 @@ https://cybersecurity.att.com/documentation/usm-appliance/ids-configuration/file
 
 Local config file at `C:\Program Files (x86)\ossec-agent\ossec.conf`
 
-```<syscheck>
+```
+<syscheck>
 
     <!-- Default frequency, every 20 hours. It doesn't need to be higher
       -  on most systems and one a day should be enough.
@@ -15,4 +16,6 @@ Local config file at `C:\Program Files (x86)\ossec-agent\ossec.conf`
       -  to enable it.
       -->
     <disabled>no</disabled>
-    <directories realtime="yes" check_all="yes">C:\Users/local-admin/Documents</directories>```
+    <directories realtime="yes" check_all="yes">C:\Users/local-admin/Documents</directories>
+</syscheck>
+```
