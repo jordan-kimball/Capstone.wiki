@@ -11,4 +11,5 @@ https://github.com/jordan-kimball/Capstone/wiki/Refrences
 https://github.com/NE-Collegiate-Cyber-Defense-League/NECCDC-2022/projects/1
 ## Design Project 1 Documentation
 https://github.com/jordan-kimball/Capstone/wiki/OSSIM-Setup
+
 WIP for sprint 2: https://github.com/jordan-kimball/Capstone/wiki/OSSIM-File-Integrity
