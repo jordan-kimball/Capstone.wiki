@@ -13,3 +13,7 @@ https://github.com/NE-Collegiate-Cyber-Defense-League/NECCDC-2022/projects/1
 https://github.com/jordan-kimball/Capstone/wiki/OSSIM-Setup
 
 WIP for sprint 2: https://github.com/jordan-kimball/Capstone/wiki/OSSIM-File-Integrity
+# Project Demonstration
+I had already recorded a video before I spoke with Lucas and he told me that you said we didn't need to record one since you are in our sprint meetings, so if you want to take a look that is here:
+
+https://drive.google.com/file/d/1W3-QpKSvmF4-ITImBvnQw0QpgsUToyZl/view?usp=sharing
