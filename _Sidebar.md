@@ -1,5 +1,4 @@
-
-#[[Home]]
+# [[Home]]
 ## Spring Semester Pages
 | Page | Reflection |
 |---|---|
@@ -24,7 +23,7 @@
   * [[OSSIM-File-Integrity]]
   * [[OSSIM-Setup]]
   * [[Design-Project-1]]
-  * [[Design-Project-2]]
+  * [[Design-Project-2-Objectives]]
   * [[Potential-Topics]]
 
 ## [[Refrences]]
