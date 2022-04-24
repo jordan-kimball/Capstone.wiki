@@ -1,5 +1,7 @@
-# Sidebar
-| Page | Reflection 
+
+#[[Home]]
+## Spring Semester Pages
+| Page | Reflection |
 |---|---|
 |:white_check_mark: [[1.1-Sprint]] |:white_check_mark: [[Reflection02]]
 |:white_check_mark: 1.2 Sprint |:x: [[Reflection03]] |
@@ -13,3 +15,16 @@
 |:white_check_mark: [[4.1-Sprint]] |:x: [[Reflection11]]  |
 |:white_check_mark: 4.2 Sprint  |:x: [[Reflection12]]  |
 |:x: [[4.3-Sprint]] |:x: [[Reflection13]]  |
+##  Fall Semester Pages
+  * [[Abstract,-Problem,-and-Purpose]]
+  * [[Background-and-History]]
+  * [[Concerns-and-Implications-1]]
+  * [[Concerns-and-Implications-2]]
+  * [[Implementation-Dependencies]]
+  * [[OSSIM-File-Integrity]]
+  * [[OSSIM-Setup]]
+  * [[Design-Project-1]]
+  * [[Design-Project-2]]
+  * [[Potential-Topics]]
+
+## [[Refrences]]
