@@ -1,0 +1,2 @@
+# Week 3 Reflection
+Week 3 was a R&R week after Qualifying.  Other than going through and clearing out the NECCDC proejct board for qualifying, I did not do anyting for the project (as instructed by Devin)
