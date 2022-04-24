@@ -1,6 +1,6 @@
 # Sidebar
 |Sprint | Page | Reflection 
-|---|---|---|---|---|
+|---|---|---|
 |**1.1** |:white_check_mark: [[1.1-Sprint]] |:white_check_mark: [[Reflection02]]
 |**1.2** |:white_check_mark: 1.2 Sprint |:x: [[Reflection03]] |
 |**1.3** |:x: [[1.3-Sprint]] |:x: [[Reflection04]]  |
