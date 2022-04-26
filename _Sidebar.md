@@ -6,7 +6,7 @@
 |:white_check_mark: 1.2 Sprint |:white_check_mark: [[Reflection03]] |
 |:x: [[1.3-Sprint]] |:white_check_mark: [[Reflection04]]  |
 |:white_check_mark: [[2.1-Sprint]] |:white_check_mark: [[Reflection05]]  |
-|:white_check_mark: 2.2 Sprint  |:x: [[Reflection06]]  |
+|:white_check_mark: 2.2 Sprint  |:white_check_mark:  [[Reflection06]]  |
 |:x: [[2.3-Sprint]] |:x: [[Reflection07]]  |
 |:white_check_mark: [[3.1-Sprint]] |:x: [[Reflection08]] |
 |:white_check_mark: 3.2 Sprint  |:x: [[Reflection09]]  |
