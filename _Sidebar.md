@@ -10,10 +10,10 @@
 |:x: [[2.3-Sprint]] |:white_check_mark: [[Reflection07]]  |
 |:white_check_mark: [[3.1-Sprint]] |:white_check_mark: [[Reflection08]] |
 |:white_check_mark: 3.2 Sprint  |:white_check_mark: [[Reflection09]]  |
-|:x: [[3.3-Sprint]] |:x: [[Reflection10]]  |
-|:white_check_mark: [[4.1-Sprint]] |:x: [[Reflection11]]  |
-|:white_check_mark: 4.2 Sprint  |:x: [[Reflection12]]  |
-|:x: [[4.3-Sprint]] |:x: [[Reflection13]]  |
+|:x: [[3.3-Sprint]] |:white_check_mark:  [[Reflection10]]  |
+|:white_check_mark: [[4.1-Sprint]] |:white_check_mark:  [[Reflection11]]  |
+|:white_check_mark: 4.2 Sprint  |:white_check_mark:  [[Reflection12]]  |
+|:x: [[4.3-Sprint]] |:white_check_mark:  [[Reflection13]]  |
 ##  Fall Semester Pages
   * [[Abstract,-Problem,-and-Purpose]]
   * [[Background-and-History]]
