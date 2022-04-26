@@ -8,7 +8,7 @@
 |:white_check_mark: [[2.1-Sprint]] |:white_check_mark: [[Reflection05]]  |
 |:white_check_mark: 2.2 Sprint  |:white_check_mark:  [[Reflection06]]  |
 |:x: [[2.3-Sprint]] |:white_check_mark: [[Reflection07]]  |
-|:white_check_mark: [[3.1-Sprint]] |:x: [[Reflection08]] |
+|:white_check_mark: [[3.1-Sprint]] |:white_check_mark: [[Reflection08]] |
 |:white_check_mark: 3.2 Sprint  |:x: [[Reflection09]]  |
 |:x: [[3.3-Sprint]] |:x: [[Reflection10]]  |
 |:white_check_mark: [[4.1-Sprint]] |:x: [[Reflection11]]  |

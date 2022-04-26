@@ -7,8 +7,8 @@
 |**Week 4** |1.3 |2/7 |:x: [[1.3-Sprint]] |:white_check_mark: [[Reflection04]]  |
 |**Week 5** |2.1|2/14 |:white_check_mark: [[2.1-Sprint]] |:white_check_mark: [[Reflection05]]  |
 |**Week 6**  |2.2|2/21 |:white_check_mark: 2.2 Sprint  |:white_check_mark: [[Reflection06]]  |
-|**Week 7** |2.3 |2/28 |:x: [[2.3-Sprint]] |:x: [[Reflection07]]  |
-|**Week 8** |3.1|3/7 |:white_check_mark: [[3.1-Sprint]] |:white_check_mark: [[Reflection08]] |
+|**Week 7** |2.3 |2/28 |:x: [[2.3-Sprint]] |:white_check_mark: [[Reflection07]]  |
+|**Week 8** |3.1|3/7 |:white_check_mark: [[3.1-Sprint]] |:white_check_mark:[[Reflection08]] |
 |**Week 9 (REGIONALS)** |3.2 |3/21 |:white_check_mark: 3.2 Sprint  |:x: [[Reflection09]]  |
 |**Week 10** |3.3 |4/4 |:x: [[3.3-Sprint]] |:x: [[Reflection10]]  |
 |**Week 11** |4.1 |4/11 |:white_check_mark: [[4.1-Sprint]] |:x: [[Reflection11]]  |
