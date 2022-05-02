@@ -1,19 +1,21 @@
 # [[Home]]
 ## Spring Semester Pages
-| Page | Reflection |
+### [Project Dashboard](https://github.com/jordan-kimball/Capstone/projects/1)
+### Sprints and Reflections:
+| Sprint | Reflection |
 |---|---|
-|:white_check_mark: [[1.1-Sprint]] |:white_check_mark: [[Reflection02]]
-|:white_check_mark: 1.2 Sprint |:white_check_mark: [[Reflection03]] |
-|:x: [[1.3-Sprint]] |:white_check_mark: [[Reflection04]]  |
-|:white_check_mark: [[2.1-Sprint]] |:white_check_mark: [[Reflection05]]  |
-|:white_check_mark: 2.2 Sprint  |:white_check_mark:  [[Reflection06]]  |
-|:x: [[2.3-Sprint]] |:white_check_mark: [[Reflection07]]  |
-|:white_check_mark: [[3.1-Sprint]] |:white_check_mark: [[Reflection08]] |
-|:white_check_mark: 3.2 Sprint  |:white_check_mark: [[Reflection09]]  |
-|:x: [[3.3-Sprint]] |:white_check_mark:  [[Reflection10]]  |
-|:white_check_mark: [[4.1-Sprint]] |:white_check_mark:  [[Reflection11]]  |
-|:white_check_mark: 4.2 Sprint  |:white_check_mark:  [[Reflection12]]  |
-|:x: [[4.3-Sprint]] |:white_check_mark:  [[Reflection13]]  |
+| [[1.1-Sprint]] | [[Reflection02]]
+| 1.2 Sprint | [[Reflection03]] |
+| [[1.3-Sprint]] | [[Reflection04]]  |
+| [[2.1-Sprint]] | [[Reflection05]]  |
+| 2.2 Sprint  |  [[Reflection06]]  |
+| [[2.3-Sprint]] | [[Reflection07]]  |
+| [[3.1-Sprint]] | [[Reflection08]] |
+| 3.2 Sprint  | [[Reflection09]]  |
+| [[3.3-Sprint]] |  [[Reflection10]]  |
+| [[4.1-Sprint]] |  [[Reflection11]]  |
+| 4.2 Sprint  |  [[Reflection12]]  |
+| [[4.3-Sprint]] |  [[Reflection13]]  |
 ##  Fall Semester Pages
   * [[Abstract,-Problem,-and-Purpose]]
   * [[Background-and-History]]
