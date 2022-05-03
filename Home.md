@@ -10,7 +10,6 @@ For our Service Capstone, [Lucas Kaine](https://github.com/lkaine24/capstone/wik
 
 ## Project Outcomes
 Overall the project was very successful.  I ran into many roadblocks over the course of the project, but was able to successfully complete all major tasks.  My responsibilities for NECCDC 2022 were all satisfied and the competition ran well for Qualifiers and Regionals.  We had a scoring issue for Qualifiers, but that was not on my side of the project and Lucas was able to sort everyting out for Regionals which ran with a 99.98% uptime.  
-### Project Video (Link when filmed)
 ## Spring Semester Pages
 ### [Project Dashboard](https://github.com/jordan-kimball/Capstone/projects/1)
 ### Sprints and Reflections
